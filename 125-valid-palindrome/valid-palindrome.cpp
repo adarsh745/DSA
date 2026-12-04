@@ -2,28 +2,25 @@ class Solution {
 public:
     bool isPalindrome(string s) {
 
-        string newS="";
+        string str="";
 
-        for(char c : s)
+        for(int i=0;i<s.size();i++)
         {
-            if(isalnum(c))
-            {
-                newS+=tolower(c);
+            if(isalnum(s[i])) str+=tolower(s[i]);
 
-            }
         }
 
-        cout<<newS;
-        string Ss=newS;
-        reverse(newS.begin(), newS.end());
+        string neew=str;
 
-        if(Ss==newS) return true;
+        reverse(str.begin(),str.end());
 
+        cout<<s << " " << "str:"<<" "<<str;
+
+        if(neew==str) return true;
         return false;
 
 
 
-        
         
     }
 };
