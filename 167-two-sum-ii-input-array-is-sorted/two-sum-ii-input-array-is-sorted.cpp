@@ -8,7 +8,6 @@ public:
         while(l<=r)
         {
             int sum = nums[l] + nums[r];
-            // cout<<"ans:"<<" "<<sum<<" "<<" l:"<< l <<"r"<<r<<endl;
             if(sum == target)
             {
                 ans ={l+1,r+1};
